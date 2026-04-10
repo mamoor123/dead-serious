@@ -1,0 +1,13 @@
+{
+  "name": "dead-serious",
+  "version": "1.0.0",
+  "description": "Enterprise-grade error messages. Completely useless. Absolutely beautiful. 🫖",
+  "main": "index.js",
+  "keywords": ["error", "418", "teapot", "enterprise", "useless", "april-fools", "humor"],
+  "license": "MIT",
+  "author": "mamoor123",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mamoor123/dead-serious"
+  }
+}
